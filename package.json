@@ -35,7 +35,7 @@
     "oxlint": "1.76.0",
     "oxlint-tsgolint": "7.0.2001",
     "pdfjs-dist": "4.6.82",
-    "pnpm": "12.3.4",
+    "pnpm": "12.10.0",
     "typescript": "^5.3.3"
   },
   "lint-staged": {
