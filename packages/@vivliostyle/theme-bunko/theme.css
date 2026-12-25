@@ -55,6 +55,7 @@
   --vs--p-text-spacing: space-first allow-end ideograph-alpha ideograph-numeric;
   --vs--figcaption-margin-block: 1rem;
 
+  --vs-page--size: 148mm 210mm;
   /* Adding extra 1px to avoid unexpected page feeds */
   --vs-page--width: calc(
     1rem * var(--vs-line-height) * var(--vs-theme-bunko--num-of-line) + 1px
