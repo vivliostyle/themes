@@ -78,6 +78,10 @@
   --vs-footnote--marker-text-combine-upright: all;
   --vs-footnote--area-before-margin-block: 0.25rem;
   --vs-footnote--area-before-margin-inline: 0 70%;
+
+  /* In vertical text a period is on the left side of the line, and an ellipsis
+     is in the middle */
+  --vs-toc--page-leader-content: leader('…') ' ';
 }
 
 :root:lang(ja) {

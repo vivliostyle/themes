@@ -127,6 +127,9 @@
   --vs-endnote--call-sup-text-combine-upright: all;
 
   --vs-toc--page-counter-style: cjk-decimal;
+  /* In vertical text a period is on the left side of the line, and an ellipsis
+     is in the middle */
+  --vs-toc--page-leader-content: leader('…') ' ';
 }
 
 :root:lang(ja) {
