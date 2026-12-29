@@ -144,7 +144,7 @@ section:has(> .cover:first-child) .author ul {
   text-align: center;
 }
 
-@page cover {
+@media print {
   .cover:not(h1),
   section:has(> .cover:first-child) {
     height: 100vh;
