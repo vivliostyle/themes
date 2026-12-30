@@ -2,7 +2,9 @@
   "title": {{json (proper title)}},
   "author": {{json author}},
   "language": "en",
-  "size": "A5",
+  {{#if size}}
+  "size": {{json size}},
+  {{/if}}
   "toc": {
     "title": "Contents"
   },

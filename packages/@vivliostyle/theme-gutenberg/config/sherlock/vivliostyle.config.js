@@ -4,7 +4,6 @@ import { defineConfig } from '@vivliostyle/cli';
 export default defineConfig({
   title: 'The Adventures of Sherlock Holmes',
   language: 'en',
-  size: 'A5',
   theme: ['sherlock.css'],
   entry: [
     'templates/sherlock/cover.md',

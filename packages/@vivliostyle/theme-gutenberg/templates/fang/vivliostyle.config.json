@@ -2,7 +2,9 @@
   "title": {{json (proper title)}},
   "author": {{json author}},
   "language": "en",
-  "size": "A5",
+  {{#if size}}
+  "size": {{json size}},
+  {{/if}}
   "theme": { "specifier": {{#if theme}}{{json theme}}{{else}}"@vivliostyle/theme-gutenberg"{{/if}}, "import": "fang.css" },
   "entry": [
     "cover.md",

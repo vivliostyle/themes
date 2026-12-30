@@ -4,7 +4,6 @@ import { defineConfig } from '@vivliostyle/cli';
 export default defineConfig({
   title: 'vivliostyle-theme-academic のサンプル',
   language: 'ja',
-  size: 'A4',
   theme: ['theme.css'],
   entry: [
     {

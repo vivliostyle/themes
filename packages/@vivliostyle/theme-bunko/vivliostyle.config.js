@@ -5,7 +5,6 @@ export default defineConfig({
   language: 'ja',
   theme: ['theme.css'],
   entry: ['templates/default/bunko.md'],
-  size: '148mm,210mm',
   output: [
     'book.pdf',
     {
