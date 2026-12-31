@@ -179,7 +179,9 @@ section:has(> .cover:first-child) .author ul {
 
 @page cover {
   background-color: var(--vs-theme-slide--cover-page-color-bg);
+}
 
+@media print {
   .cover:not(h1),
   section:has(> .cover:first-child) {
     height: 100vh;
