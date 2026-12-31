@@ -1,5 +1,11 @@
 # @vivliostyle/theme-academic
 
+## 3.1.2
+
+### Patch Changes
+
+- [#174](https://github.com/vivliostyle/themes/pull/174) [`2b7c83d`](https://github.com/vivliostyle/themes/commit/2b7c83d70027715b8501f3e30a5e2e75551c35a0) Thanks [@MurakamiShinyu](https://github.com/MurakamiShinyu)! - Move the height of the cover from `@page cover` to `@media print`. Style rules are not allowed in `@page` rules, and only Vivliostyle.js up to v2.47.2 applied them.
+
 ## 3.1.1
 
 ### Patch Changes
