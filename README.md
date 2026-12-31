@@ -127,17 +127,17 @@ module.exports = {
 
 > original author: `Vivliostyle <mail@vivliostyle.org>`
 
-### [Centered Heading Line Graph](packages/@vivliostyle/theme-centered-heading-line-graph)
+### [Vertical Numbered Heading Graph](packages/@vivliostyle/theme-vertical-numbered-heading-graph)
 
-Two-column theme for English textbooks, with centered numbered headings and many tables and line graphs
+Single-column vertical theme for academic nonfiction, with numbered section headings and horizontal graphs at the bottom of the page
 
-[![](https://img.shields.io/npm/v/@vivliostyle/theme-centered-heading-line-graph.svg)](https://npmjs.com/package/@vivliostyle/theme-centered-heading-line-graph)
-[![npm: total downloads](https://flat.badgen.net/npm/dt/@vivliostyle/theme-centered-heading-line-graph)](https://npmjs.com/package/@vivliostyle/theme-centered-heading-line-graph)
-![npm: license](https://flat.badgen.net/npm/license/@vivliostyle/theme-centered-heading-line-graph)
+[![](https://img.shields.io/npm/v/@vivliostyle/theme-vertical-numbered-heading-graph.svg)](https://npmjs.com/package/@vivliostyle/theme-vertical-numbered-heading-graph)
+[![npm: total downloads](https://flat.badgen.net/npm/dt/@vivliostyle/theme-vertical-numbered-heading-graph)](https://npmjs.com/package/@vivliostyle/theme-vertical-numbered-heading-graph)
+![npm: license](https://flat.badgen.net/npm/license/@vivliostyle/theme-vertical-numbered-heading-graph)
 
 ```js
 module.exports = {
-  theme: '@vivliostyle/theme-centered-heading-line-graph',
+  theme: '@vivliostyle/theme-vertical-numbered-heading-graph',
 };
 ```
 
@@ -159,22 +159,6 @@ module.exports = {
 
 > original author: `Vivliostyle <mail@vivliostyle.org>`
 
-### [Vertical Numbered Heading Graph](packages/@vivliostyle/theme-vertical-numbered-heading-graph)
-
-Single-column vertical theme for academic nonfiction, with numbered section headings and horizontal graphs at the bottom of the page
-
-[![](https://img.shields.io/npm/v/@vivliostyle/theme-vertical-numbered-heading-graph.svg)](https://npmjs.com/package/@vivliostyle/theme-vertical-numbered-heading-graph)
-[![npm: total downloads](https://flat.badgen.net/npm/dt/@vivliostyle/theme-vertical-numbered-heading-graph)](https://npmjs.com/package/@vivliostyle/theme-vertical-numbered-heading-graph)
-![npm: license](https://flat.badgen.net/npm/license/@vivliostyle/theme-vertical-numbered-heading-graph)
-
-```js
-module.exports = {
-  theme: '@vivliostyle/theme-vertical-numbered-heading-graph',
-};
-```
-
-> original author: `Vivliostyle <mail@vivliostyle.org>`
-
 ### [Wide Margin Speaker Indent](packages/@vivliostyle/theme-wide-margin-speaker-indent)
 
 Single-column theme with wide margins for technical doujinshi, setting interview pages with hanging indents under speaker names
@@ -186,6 +170,22 @@ Single-column theme with wide margins for technical doujinshi, setting interview
 ```js
 module.exports = {
   theme: '@vivliostyle/theme-wide-margin-speaker-indent',
+};
+```
+
+> original author: `Vivliostyle <mail@vivliostyle.org>`
+
+### [Centered Heading Line Graph](packages/@vivliostyle/theme-centered-heading-line-graph)
+
+Two-column theme for English textbooks, with centered numbered headings and many tables and line graphs
+
+[![](https://img.shields.io/npm/v/@vivliostyle/theme-centered-heading-line-graph.svg)](https://npmjs.com/package/@vivliostyle/theme-centered-heading-line-graph)
+[![npm: total downloads](https://flat.badgen.net/npm/dt/@vivliostyle/theme-centered-heading-line-graph)](https://npmjs.com/package/@vivliostyle/theme-centered-heading-line-graph)
+![npm: license](https://flat.badgen.net/npm/license/@vivliostyle/theme-centered-heading-line-graph)
+
+```js
+module.exports = {
+  theme: '@vivliostyle/theme-centered-heading-line-graph',
 };
 ```
 
