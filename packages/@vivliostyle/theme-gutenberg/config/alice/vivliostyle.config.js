@@ -4,7 +4,6 @@ import { defineConfig } from '@vivliostyle/cli';
 export default defineConfig({
   title: 'Alice’s Adventures in Wonderland',
   language: 'en',
-  size: 'A5',
   theme: ['alice.css'],
   entry: [
     'templates/alice/cover.md',

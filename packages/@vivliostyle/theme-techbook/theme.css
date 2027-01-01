@@ -65,6 +65,7 @@
   --vs-footnote--area-before-margin-inline: 0 70%;
   --vs-footnote--area-margin-block: var(--vs-spacing-rlh) 0;
 
+  --vs-page--size: 182mm 257mm;
   --vs-page--margin-top: 25mm;
   --vs-page--margin-bottom: 25mm;
   --vs-page--margin-left: 22mm;

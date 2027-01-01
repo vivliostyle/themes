@@ -59,6 +59,7 @@
   --vs--table-cell-padding-block: 0;
   --vs--table-cell-padding-inline: 0.5rem;
 
+  --vs-page--size: A4;
   --vs-page--margin-top: 25mm;
   --vs-page--margin-bottom: 25mm;
   --vs-page--margin-left: 20mm;

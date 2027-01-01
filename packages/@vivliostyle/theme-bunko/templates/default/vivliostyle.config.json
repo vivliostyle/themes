@@ -2,7 +2,9 @@
   "title": {{json (proper title)}},
   "author": {{json author}},
   "language": "ja",
-  "size": "148mm,210mm",
+  {{#if size}}
+  "size": {{json size}},
+  {{/if}}
   "theme": {{#if theme}}{{json theme}}{{else}}"@vivliostyle/theme-bunko"{{/if}},
   "entry": [
     "bunko.md"
