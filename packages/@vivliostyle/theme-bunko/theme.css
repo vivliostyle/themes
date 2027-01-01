@@ -78,6 +78,11 @@
   --vs-footnote--marker-text-combine-upright: all;
   --vs-footnote--area-before-margin-block: 0.25rem;
   --vs-footnote--area-before-margin-inline: 0 70%;
+
+  /* In vertical text a period is on the left side of the line, and an ellipsis
+     is in the middle. A space after the leader would leave a gap before a page
+     number set with `text-combine-upright`. */
+  --vs-toc--page-leader-content: leader('…');
 }
 
 :root:lang(ja) {
@@ -140,7 +145,8 @@ figure > picture > img {
 
 /* 縦中横 */
 .tcy,
-:not(.footnote) > a[href^='http']::after {
+:not(.footnote) > a[href^='http']::after,
+:is([id='toc'], [role='doc-toc']) li > a::after {
   text-combine-upright: all;
 }
 

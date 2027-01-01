@@ -127,6 +127,10 @@
   --vs-endnote--call-sup-text-combine-upright: all;
 
   --vs-toc--page-counter-style: cjk-decimal;
+  /* In vertical text a period is on the left side of the line, and an ellipsis
+     is in the middle. A space after the leader would leave a gap before a page
+     number set with `text-combine-upright`. */
+  --vs-toc--page-leader-content: leader('…');
 }
 
 :root:lang(ja) {
